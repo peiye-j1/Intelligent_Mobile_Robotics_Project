@@ -1,0 +1,7 @@
+# 课程作业2：路径与轨迹规划实验 —— 运行依赖
+# 用法： pip install -r requirements.txt
+# 测试环境：Python 3.12.10 (Windows 11) / 依赖版本见下（与本仓库调试、出图所用版本一致）
+
+numpy==1.26.3
+scipy==1.12.0
+matplotlib==3.8.2
